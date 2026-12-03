@@ -1,4 +1,5 @@
 import asyncio
+from datetime import datetime
 from pytok.tiktok import PyTok
 
 HASHTAGS_OURO = [
@@ -23,8 +24,13 @@ async def main():
                     score = round(views / segs, 1)
 
                     if views >= 10000:
+                        autor = d.get("author", {}).get("uniqueId", "desconhecido")
+                        vid_id = d.get("id", "")
+                        url = f"https://tiktok.com@{autor}/video/{vid_id}"
+                        timestamp = d.get("createTime", 0)
+                        data_pub = datetime.fromtimestamp(timestamp).strftime("%d/%m/%Y") if timestamp else "N/A"
                         desc = d.get("desc", "").replace("\n", " ")[:180]
-                        candidatos.append((score, views, duracao, f"#{tag}", desc))
+                        candidatos.append((score, views, duracao, data_pub, f"#{tag}", autor, url, desc))
             except Exception as e:
                 print(f"Aviso na hashtag #{tag}: {e}")
 
@@ -33,9 +39,10 @@ async def main():
     with open("top3_hoje.txt", "w", encoding="utf-8") as f:
         f.write("TOP 5 TEMAS VIRAIS DE HOJE (EUA - VIA HASHTAGS):\n\n")
         if not candidatos:
-            f.write("Nenhum video coletado. Verificar trending.\n")
-        for i, (score, views, duracao, tag, desc) in enumerate(candidatos[:5], 1):
-            f.write(f"{i}. [Score: {score}x | Views: {views} | {duracao}s] ({tag})\n")
+            f.write("Nenhum video coletado nesta rodada.\n")
+        for i, (score, views, duracao, data_pub, tag, autor, url, desc) in enumerate(candidatos[:5], 1):
+            f.write(f"{i}. [Score: {score}x | Views: {views} | {duracao}s | Data: {data_pub}] ({tag})\n")
+            f.write(f"Canal: @{autor} | Link: {url}\n")
             f.write(f"Gancho/Tema: {desc}\n\n")
 
 if __name__ == "__main__":
