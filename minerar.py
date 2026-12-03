@@ -83,7 +83,7 @@ async def minerar_nicho(api, nome_canal, hashtags, limite_data):
             f.write(f"Gancho/Tema: {desc}\n\n")
 
 async def main():
-    limite_data = datetime.now() - timedelta(days=30)
+    limite_data = datetime.now() - timedelta(days=7)
     async with PyTok(headless=True) as api:
         for nome_canal, hashtags in NICHOS.items():
             await minerar_nicho(api, nome_canal, hashtags, limite_data)
