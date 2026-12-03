@@ -35,7 +35,8 @@ async def main():
                     if dt_video >= limite_data and duracao >= 55 and views >= 10000:
                         autor = d.get("author", {}).get("uniqueId", "desconhecido")
                         vid_id = d.get("id", "")
-                        url = f"https://tiktok.com@{autor}/video/{vid_id}"
+                        base = "https://www.tiktok.com" + "/"
+                        url = f"{base}@{autor}/video/{vid_id}"
                         data_pub = dt_video.strftime("%d/%m/%Y")
                         desc = d.get("desc", "").replace("\n", " ")[:180]
                         candidatos.append((score, views, duracao, data_pub, f"#{tag}", autor, url, desc))
