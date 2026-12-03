@@ -15,11 +15,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install git+https://github.com/MEOMcGill/pytok.git
+      - run: pip install git+https://github.com
       - run: python minerar.py
+      - run: python analisar_meus_canais.py
+      - run: python estrategista.py
       - run: |
           git config user.name "Bot Minerador"
           git config user.email "bot@github.com"
-          git add top3_hoje.txt
-          git commit -m "Atualiza Top 3 virais do dia" || exit 0
+          git add *.txt
+          git commit -m "Atualiza inteligencia completa dos dois canais" || exit 0
           git push
