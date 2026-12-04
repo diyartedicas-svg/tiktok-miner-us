@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (03/12/2026)
+ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (04/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[OK] EM ALTA: Ultimo video (4 views) superou sua media (4).
+[OK] EM ALTA: Ultimo video (492 views) superou sua media (248).
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[MELHORAR] Engajamento em 0.0%. Inserir pergunta polarizadora 10s antes do fim.
-- Seu campeao recente: 'No prison could hold him. A cigarette did.   #history #truestory  #japan #a...' (4 views)
+[MELHORAR] Engajamento em 1.43%. Inserir pergunta polarizadora 10s antes do fim.
+- Seu campeao recente: '🌺 Mexico kicked him out… so America named its Christmas flower after him Th...' (492 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (@acurioustwist | 59,000 views | Score 150.0x):
-- Tema/Gancho: Every country has its legendary warrior ⚔️🌍 Samurai, Spartans, Vikings, Zulu warriors, cowboys… and Mexico has the longest list 🦅🐆 Which one would win? 👀 #history #warriors #samura
-- Link de estudo: https://tiktok.com/@acurioustwist/video/7714485943738174751
-
-Oportunidade #2 (@acurioustwist | 57,200 views | Score 150.0x):
+Oportunidade #1 (@acurioustwist | 84,200 views | Score 150.0x):
 - Tema/Gancho: Your Christmas flower isn't American… it's MEXICAN 🇲🇽🌺🤯 And it's named after a man Mexico wanted GONE, because he came for Texas 🤠 Poinsettia or Nochebuena? 🎄 #poinsettia #christma
 - Link de estudo: https://tiktok.com/@acurioustwist/video/7714819510561230093
+
+Oportunidade #2 (@acurioustwist | 62,800 views | Score 150.0x):
+- Tema/Gancho: Every country has its legendary warrior ⚔️🌍 Samurai, Spartans, Vikings, Zulu warriors, cowboys… and Mexico has the longest list 🦅🐆 Which one would win? 👀 #history #warriors #samura
+- Link de estudo: https://tiktok.com/@acurioustwist/video/7714485943738174751
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
