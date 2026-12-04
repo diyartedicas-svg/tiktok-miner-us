@@ -2,18 +2,18 @@ ENGENHARIA EXECUTIVA @MIGUELYBETO (04/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (779 views vs media 1,615). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (236 views vs media 1,593). Reforcar choque visual no segundo 0.0.
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[OK] AUTORIDADE: Engajamento forte em 4.67%.
-- Seu campeao recente: 'Hacían Fila Para Darle Su Dinero 💸 La Historia Real de Ponzi ¿Qué es un esq...' (5,849 views)
+[OK] AUTORIDADE: Engajamento forte em 4.4%.
+- Seu campeao recente: 'Hacían Fila Para Darle Su Dinero 💸 La Historia Real de Ponzi ¿Qué es un esq...' (5,864 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#finanzaspersonales | 421,400 views | Score 101.6x):
-- Tema/Gancho: Si estás muy endeudado, haz estas 3 cosas. La tercera es la que más funciona (y casi nadie la hace). #deudas #salirdedeudas #finanzaspersonales #educacionfinanciera #tarjetadecredi
-- Link de estudo: https://tiktok.com/@finanzaspersonalesia/video/7714490412710268199
+Oportunidade #1 (#moneytok | 116,700 views | Score 64.1x):
+- Tema/Gancho: One of the best side hustles to start from home #aitutorial #sidehustle #youtubemonetization 
+- Link de estudo: https://tiktok.com/@itsjocelynj/video/7713744046669171998
 
-Oportunidade #2 (#impuestosusa | 235,400 views | Score 26.3x):
-- Tema/Gancho: Cómo funcionan las subastas de casas con impuestos atrasados en EE. UU.: lista gratis del condado, título sucio y demanda de título limpio. ¿Lo sabías? #bienesraices #subastas #lat
-- Link de estudo: https://tiktok.com/@dinero.pocoetico/video/7714445469673393422
+Oportunidade #2 (#finanzaspersonales | 143,100 views | Score 59.4x):
+- Tema/Gancho: El imprudente gasta. El millonario invierte desde el día uno. 💸 ¿Cuál eres tú? Guarda este video y empieza hoy. #finanzaspersonales #educacionfinanciera #libertadfinanciera #dinero
+- Link de estudo: https://tiktok.com/@jonathanalberto612/video/7713493289604893953
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
