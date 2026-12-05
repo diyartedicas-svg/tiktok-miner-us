@@ -2,18 +2,18 @@ ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (05/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (88 views vs media 199). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (184 views vs media 232). Reforcar choque visual no segundo 0.0.
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[MELHORAR] Engajamento em 2.12%. Inserir pergunta polarizadora 10s antes do fim.
-- Seu campeao recente: '🌺 Mexico kicked him out… so America named its Christmas flower after him Th...' (507 views)
+[OK] AUTORIDADE: Engajamento forte em 4.24%.
+- Seu campeao recente: '🌺 Mexico kicked him out… so America named its Christmas flower after him Th...' (509 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#todayilearned | 174,800 views | Score 33.5x):
-- Tema/Gancho: acceptance makes life easier 😭
-- Link de estudo: https://tiktok.com/@beingandbecomingavi/video/7714036353977175317
-
-Oportunidade #2 (#untoldhistory | 103,100 views | Score 32.8x):
+Oportunidade #1 (#untoldhistory | 103,700 views | Score 32.8x):
 - Tema/Gancho: The untold story and bravery of Cathay Williams #blackhistory #blackexcellence #blackgirlmagic #historytok #slavery 
 - Link de estudo: https://tiktok.com/@staylearnin/video/7712975571508055309
+
+Oportunidade #2 (#untoldhistory | 15,700 views | Score 26.1x):
+- Tema/Gancho: The Church of England wasn’t merely a witness to the transatlantic slave trade; it was an active participant. Enslaved Africans were branded, exploited and treated as property. A h
+- Link de estudo: https://tiktok.com/@kuddy177/video/7714490054978096387
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
