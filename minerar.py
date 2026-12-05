@@ -1,5 +1,6 @@
 import asyncio
 import math
+import re
 from datetime import datetime, timedelta
 from pytok.tiktok import PyTok
 
@@ -37,12 +38,18 @@ CANAIS_MODELO = {
 VIDEOS_POR_CANAL_MODELO = 15
 
 # Transferibilidade para o público latino nos EUA (só Miguel y Beto)
+# Palavras de finanças/direitos (sem termos genéricos como "usa", "home" ou "trabajo", que puxavam vlog e notícia)
 PALAVRAS_EUA_UNIVERSAIS = [
-    "usa", "ee.uu", "eeuu", "estados unidos", "credit", "crédito", "credito", "score", "401k", "ira", "irs", "tax", "impuesto",
-    "debt", "deuda", "dívida", "divida", "saving", "ahorro", "poupança", "poupanca", "scam", "estafa", "golpe", "rent", "renta",
-    "aluguel", "paycheck", "cheque", "salário", "salario", "sueldo", "quincena", "tarjeta", "cartão", "cartao", "card", "bank",
-    "banco", "budget", "presupuesto", "orçamento", "interest", "interés", "interes", "juros", "invest", "invert", "dinero",
-    "money", "dinheiro", "casa", "house", "home", "mortgage", "hipoteca", "seguro", "insurance", "trabajo", "job", "work",
+    "credit*", "crédito*", "credito*", "score", "401k", "ira", "irs", "tax*", "impuesto*", "debt*", "deuda*", "dívida*", "divida*",
+    "saving*", "ahorro*", "poupança*", "poupanca*", "scam*", "estafa*", "golpe*", "rent*", "renta*", "aluguel*", "paycheck*", "cheque*",
+    "salário*", "salario*", "sueldo*", "quincena*", "tarjeta*", "cartão*", "cartao*", "credit card*", "bank*", "banco*", "budget*",
+    "presupuesto*", "orçamento*", "interest*", "interés*", "interes*", "juros*", "invest*", "invert*", "dinero*", "money*", "dinheiro*",
+    "mortgage*", "hipoteca*", "insurance*", "seguro*", "subasta*", "auction*", "herencia*", "inheritance*", "etf*", "finanz*", "financ*", "ahorr*", "deud*", "impuest*",
+]
+# Propaganda / venda (sai da lista em qualquer canal)
+PALAVRAS_PROPAGANDA = [
+    "link in bio", "link in my bio", "link en bio", "link en mi bio", "link na bio", "enlace en mi perfil", "our app",
+    "nuestra app", "nosso app", "#ad ", "#ad,", "#sponsored", "#publi", "get yours", "use my code", "usa mi código", "promo code",
 ]
 PALAVRAS_OUTRO_PAIS = [
     "fgts", "pix", "inss", "receita federal", "cpf", "mei", "irpf", "clt", "sat", "afore", "infonavit", "imss", "hacienda",
@@ -68,13 +75,22 @@ def num(v):
         return 0
 
 
+def tem(texto, palavras):
+    """Procura palavra inteira (sem pegar pedaço de outra palavra). Termo com * no fim vale como prefixo: invest* acha investing."""
+    for p in palavras:
+        fim = "" if p.endswith("*") else r"(?![a-z0-9áéíóúñãõç])"
+        if re.search(r"(?<![a-z0-9áéíóúñãõç])" + re.escape(p.rstrip("*")) + fim, texto):
+            return True
+    return False
+
+
 def transferibilidade(canal, idioma, desc):
     if canal != "miguelybeto":
         return "ALTA" if idioma == "EN" else "MEDIA"
     t = desc.lower()
-    if any(p in t for p in PALAVRAS_OUTRO_PAIS):
+    if tem(t, PALAVRAS_OUTRO_PAIS):
         return "BAIXA"
-    if any(p in t for p in PALAVRAS_EUA_UNIVERSAIS):
+    if tem(t, PALAVRAS_EUA_UNIVERSAIS):
         return "ALTA"
     return "MEDIA"
 
@@ -94,6 +110,8 @@ def avaliar(d, canal, idioma, origem, limite_data, views_min, feitos, bonus=1.0)
     if dt < limite_data or duracao < DURACAO_MIN or views < views_min:
         return None
     desc = (d.get("desc", "") or "").replace("\n", " ")[:180]
+    if any(p in (d.get("desc", "") or "").lower() for p in PALAVRAS_PROPAGANDA):
+        return None
     eng = (salvos + shares) / max(views, 1) * 100
     transf = transferibilidade(canal, idioma, desc)
     score = round(eng * math.log10(max(views, 10)) * PESO_TRANSF[transf] * bonus, 1)
