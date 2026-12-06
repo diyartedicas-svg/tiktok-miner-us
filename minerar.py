@@ -8,10 +8,10 @@ from pytok.tiktok import PyTok
 # CONFIGURAÇÃO
 # Cada grupo = (idioma de origem, lista de hashtags, vídeos por hashtag, views mínimas)
 # O conteúdo de outros idiomas entra como FONTE DE FORMATO/IDEIA: o roteiro é sempre
-# nosso, em espanhol (Miguel y Beto) ou inglês (Inkredible), com fatos conferidos.
+# nosso, em espanhol (Miguel y Beto / Dibudato) ou inglês (Inkredible), com fatos conferidos.
 # ---------------------------------------------------------------------------
 JANELA_DIAS = 14
-DURACAO_MIN = 55
+DURACAO_MIN = 35
 TOP_N = 15
 PAUSA_ENTRE_BUSCAS = 2  # segundos, para não sobrecarregar o TikTok
 
@@ -23,22 +23,26 @@ FONTES = {
         ("PT", ["financaspessoais", "educacaofinanceira"], 25, 20000),
     ],
     "inkrediblehistory": [
-        ("EN", ["weirdhistory", "crazyhistory", "historyfacts", "untoldhistory", "todayilearned", "truestory"], 30, 15000),
-        ("ES", ["datoscuriosos", "historiasreales", "historia"], 25, 20000),
-        ("PT", ["curiosidadeshistoricas"], 25, 20000),
+        # Novo formato: histórias de suspense, regras absurdas e mistérios estilo @talesbyyoshi (Roblox 3D / What If)
+        ("EN", ["inthistown", "inthisworld", "robloxstory", "weirdhistory", "untoldhistory", "scarystories", "whatif"], 35, 15000),
+        ("ES", ["enestepueblo", "historiasbizarras", "misterios"], 25, 20000),
+    ],
+    "dibudato": [
+        # Novo canal LATAM: humor ácido, verdades incômodas e histórias irônicas (Fantoches de Feltro)
+        ("ES", ["humornegro", "verdadesincomodas", "datoscuriosos", "cosasdelavida", "trabajo", "dinero"], 30, 15000),
+        ("EN", ["darkhumor", "showerthoughts", "unpopularopinion"], 25, 40000),
     ],
 }
 
 # Canais de referência acompanhados direto (além das hashtags): (idioma, @usuario)
 CANAIS_MODELO = {
     "miguelybeto": [("ES", "finanzaspersonalesia"), ("ES", "finanzason"), ("ES", "dinero.pocoetico")],
-    # Quando achar bons canais de finanças em inglês (EUA), adicione aqui como ("EN", "usuario").
-    "inkrediblehistory": [("EN", "ricksclips"), ("EN", "acurioustwist"), ("EN", "mildlyelsewhere"), ("EN", "inkredible88")],
+    "inkrediblehistory": [("EN", "talesbyyoshi"), ("EN", "hypothetical.animation"), ("EN", "ricksclips"), ("EN", "mildlyelsewhere")],
+    "dibudato": [("ES", "31minutos"), ("ES", "finanzason")],
 }
 VIDEOS_POR_CANAL_MODELO = 15
 
 # Transferibilidade para o público latino nos EUA (só Miguel y Beto)
-# Palavras de finanças/direitos (sem termos genéricos como "usa", "home" ou "trabajo", que puxavam vlog e notícia)
 PALAVRAS_EUA_UNIVERSAIS = [
     "credit*", "crédito*", "credito*", "score", "401k", "ira", "irs", "tax*", "impuesto*", "debt*", "deuda*", "dívida*", "divida*",
     "saving*", "ahorro*", "poupança*", "poupanca*", "scam*", "estafa*", "golpe*", "rent*", "renta*", "aluguel*", "paycheck*", "cheque*",
@@ -46,11 +50,13 @@ PALAVRAS_EUA_UNIVERSAIS = [
     "presupuesto*", "orçamento*", "interest*", "interés*", "interes*", "juros*", "invest*", "invert*", "dinero*", "money*", "dinheiro*",
     "mortgage*", "hipoteca*", "insurance*", "seguro*", "subasta*", "auction*", "herencia*", "inheritance*", "etf*", "finanz*", "financ*", "ahorr*", "deud*", "impuest*",
 ]
+
 # Propaganda / venda (sai da lista em qualquer canal)
 PALAVRAS_PROPAGANDA = [
     "link in bio", "link in my bio", "link en bio", "link en mi bio", "link na bio", "enlace en mi perfil", "our app",
     "nuestra app", "nosso app", "#ad ", "#ad,", "#sponsored", "#publi", "get yours", "use my code", "usa mi código", "promo code",
 ]
+
 PALAVRAS_OUTRO_PAIS = [
     "fgts", "pix", "inss", "receita federal", "cpf", "mei", "irpf", "clt", "sat", "afore", "infonavit", "imss", "hacienda",
     "cuil", "afip", "monotributo", "sunat", "dian", "anses", "aguinaldo", "nómina mexicana", "uk", "hmrc", "isa", "canada",
@@ -118,7 +124,7 @@ def avaliar(d, canal, idioma, origem, limite_data, views_min, feitos, bonus=1.0)
     autor = (d.get("author", {}) or {}).get("uniqueId", "desconhecido")
     return {
         "id": vid_id, "score": score, "views": views, "duracao": duracao, "data": dt.strftime("%d/%m/%Y"),
-        "origem": origem, "autor": autor, "url": f"https://tiktok.com/@{autor}/video/{vid_id}", "desc": desc,
+        "origem": origem, "autor": autor, "url": f"https://tiktok.com@{autor}/video/{vid_id}", "desc": desc,
         "idioma": idioma, "transf": transf, "eng": round(eng, 2),
     }
 
@@ -151,26 +157,27 @@ async def minerar_canal(api, canal, limite_data, feitos):
 
     lista = sorted(candidatos.values(), key=lambda c: c["score"], reverse=True)
 
-    # Formato compatível com o estrategista.py (Score / Views / duração / (origem) / Canal / Link / Gancho/Tema)
     with open(f"virais_{canal}.txt", "w", encoding="utf-8") as f:
         f.write(f"TOP VIRAIS RECENTES - @{canal.upper()} (ULTIMOS {JANELA_DIAS} DIAS, TODOS OS IDIOMAS):\n")
         f.write("Score = % de salvos+compartilhamentos sobre views x log10(views) x peso de transferibilidade.\n")
-        f.write("Idioma diferente do canal = usar so formato/ideia; roteiro proprio com fatos dos EUA conferidos.\n\n")
+        f.write("Idioma diferente do canal = usar so formato/ideia; roteiro proprio com fatos conferidos.\n\n")
         if not lista:
             f.write(f"Nenhum video recente acima de {DURACAO_MIN}s encontrado nesta rodada.\n")
         for i, c in enumerate(lista[:TOP_N], 1):
             f.write(f"{i}. [Score: {c['score']}x | Views: {c['views']} | {c['duracao']}s | Data: {c['data']} | "
                     f"Idioma: {c['idioma']} | Transf: {c['transf']} | Salvos+Comp: {c['eng']}%] ({c['origem']})\n")
-            f.write(f"Canal: @{c['autor']} | Link: {c['url']}\n")
-            f.write(f"Gancho/Tema: {c['desc']}\n\n")
-    print(f"[{canal}] {len(candidatos)} candidatos, top {min(TOP_N, len(lista))} salvos.")
+            f.write(f"   Canal: @{c['autor']} | Link: {c['url']}\n")
+            f.write(f"   Gancho/Tema: {c['desc']}\n\n")
+
+    print(f"[{canal}] Concluido! {len(lista[:TOP_N])} virais salvos em virais_{canal}.txt")
 
 
 async def main():
     limite_data = datetime.now() - timedelta(days=JANELA_DIAS)
     feitos = ler_feitos()
-    async with PyTok(headless=True) as api:
-        for canal in FONTES:
+    async with PyTok() as api:
+        for canal in FONTES.keys():
+            print(f"Minerando @{canal}...")
             await minerar_canal(api, canal, limite_data, feitos)
 
 
