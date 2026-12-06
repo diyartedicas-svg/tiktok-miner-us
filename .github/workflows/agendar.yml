@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install git+https://github.com/MEOMcGill/pytok.git
-      - run: python minerar.py
+      - run: xvfb-run -a python minerar.py
       - run: python analisar_meus_canais.py
       - run: python estrategista.py
       - run: |
