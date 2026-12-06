@@ -1,19 +1,11 @@
-ENGENHARIA EXECUTIVA @MIGUELYBETO (05/12/2026)
+ENGENHARIA EXECUTIVA @MIGUELYBETO (06/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (332 views vs media 1,609). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (551 views vs media 1,639). Reforcar choque visual no segundo 0.0.
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[OK] AUTORIDADE: Engajamento forte em 4.46%.
-- Seu campeao recente: 'Hacían Fila Para Darle Su Dinero 💸 La Historia Real de Ponzi ¿Qué es un esq...' (5,872 views)
+[OK] AUTORIDADE: Engajamento forte em 4.44%.
+- Seu campeao recente: 'Hacían Fila Para Darle Su Dinero 💸 La Historia Real de Ponzi ¿Qué es un esq...' (5,885 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#finanzaspersonales | 154,300 views | Score 59.2x):
-- Tema/Gancho: El imprudente gasta. El millonario invierte desde el día uno. 💸 ¿Cuál eres tú? Guarda este video y empieza hoy. #finanzaspersonales #educacionfinanciera #libertadfinanciera #dinero
-- Link de estudo: https://tiktok.com/@jonathanalberto612/video/7713493289604893953
-
-Oportunidade #2 (#personalfinance | 105,900 views | Score 55.4x):
-- Tema/Gancho: these ETFs helped me buy my parents a home in California.  Not financial advice, please do your own research.  #dadsoftiktok #investing #stocks #stockmarket #PersonalFinance 
-- Link de estudo: https://tiktok.com/@notyourdad.co/video/7714109331532254477
-
-ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
+- Sem virais novos na janela de 30 dias. Replicar estrutura do campeao recente do canal.
