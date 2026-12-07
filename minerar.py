@@ -124,7 +124,7 @@ def avaliar(d, canal, idioma, origem, limite_data, views_min, feitos, bonus=1.0)
     autor = (d.get("author", {}) or {}).get("uniqueId", "desconhecido")
     return {
         "id": vid_id, "score": score, "views": views, "duracao": duracao, "data": dt.strftime("%d/%m/%Y"),
-        "origem": origem, "autor": autor, "url": f"https://tiktok.com@{autor}/video/{vid_id}", "desc": desc,
+        "origem": origem, "autor": autor, "url": f"https://tiktok.com/@{autor}/video/{vid_id}", "desc": desc,
         "idioma": idioma, "transf": transf, "eng": round(eng, 2),
     }
 
@@ -166,8 +166,8 @@ async def minerar_canal(api, canal, limite_data, feitos):
         for i, c in enumerate(lista[:TOP_N], 1):
             f.write(f"{i}. [Score: {c['score']}x | Views: {c['views']} | {c['duracao']}s | Data: {c['data']} | "
                     f"Idioma: {c['idioma']} | Transf: {c['transf']} | Salvos+Comp: {c['eng']}%] ({c['origem']})\n")
-            f.write(f"   Canal: @{c['autor']} | Link: {c['url']}\n")
-            f.write(f"   Gancho/Tema: {c['desc']}\n\n")
+            f.write(f"Canal: @{c['autor']} | Link: {c['url']}\n")
+            f.write(f"Gancho/Tema: {c['desc']}\n\n")
 
     print(f"[{canal}] Concluido! {len(lista[:TOP_N])} virais salvos em virais_{canal}.txt")
 
