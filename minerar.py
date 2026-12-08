@@ -25,6 +25,8 @@ FONTES = {
     "inkrediblehistory": [
         # Novo formato: histórias de suspense, regras absurdas e mistérios estilo @talesbyyoshi (Roblox 3D / What If)
         ("EN", ["inthistown", "inthisworld", "robloxstory", "weirdhistory", "untoldhistory", "scarystories", "whatif"], 35, 15000),
+        # Histórias reais longas estilo @marshallgoodlooking (desastres, golpes, fugas, "a história real por trás do filme")
+        ("EN", ["truestory", "historytok", "disaster", "heist", "prisonescape"], 25, 30000),
         ("ES", ["enestepueblo", "historiasbizarras", "misterios"], 25, 20000),
     ],
     "dibudato": [
@@ -37,7 +39,7 @@ FONTES = {
 # Canais de referência acompanhados direto (além das hashtags): (idioma, @usuario)
 CANAIS_MODELO = {
     "miguelybeto": [("ES", "finanzaspersonalesia"), ("ES", "finanzason"), ("ES", "dinero.pocoetico")],
-    "inkrediblehistory": [("EN", "talesbyyoshi"), ("EN", "hypothetical.animation"), ("EN", "ricksclips"), ("EN", "mildlyelsewhere")],
+    "inkrediblehistory": [("EN", "talesbyyoshi"), ("EN", "marshallgoodlooking"), ("EN", "hypothetical.animation"), ("EN", "ricksclips"), ("EN", "mildlyelsewhere")],
     "dibudato": [("ES", "31minutos"), ("ES", "finanzason")],
 }
 VIDEOS_POR_CANAL_MODELO = 15
