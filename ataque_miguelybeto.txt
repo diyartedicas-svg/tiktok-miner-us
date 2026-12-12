@@ -2,18 +2,18 @@ ENGENHARIA EXECUTIVA @MIGUELYBETO (12/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[OK] EM ALTA: Ultimo video (13,300 views) superou sua media (2,061).
+[OK] EM ALTA: Ultimo video (17,200 views) superou sua media (2,455).
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[OK] AUTORIDADE: Engajamento forte em 5.92%.
-- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (13,300 views)
+[OK] AUTORIDADE: Engajamento forte em 5.91%.
+- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (17,200 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#personalfinance | 73,600 views | Score 61.9x):
-- Tema/Gancho: Take this as your sign to open that investment account! #financialfreedom #investingforbeginners #moneytalk #financialeducation 
-- Link de estudo: https://tiktok.com/@kayla_brianna_/video/7714483277091835150
+Oportunidade #1 (#deudas | 45,100 views | Score 50.0x):
+- Tema/Gancho: Tu padre acaba endeudado por devolver un dinero que no era suyo💸#estafas #transf
+- Link de estudo: https://tiktok.com/@user7321042161790/video/7716886701972524321
 
-Oportunidade #2 (#estafas | 636,800 views | Score 49.2x):
-- Tema/Gancho: ENCONTRÉ al MIKECRACK FALSO en ROBLOX 💀😭 #mikecrack ia estafador
-- Link de estudo: https://tiktok.com/@mikecracktok/video/7718179515188546818
+Oportunidade #2 (#finanzaspersonales | 58,700 views | Score 47.9x):
+- Tema/Gancho: Aprende a administrar tu dinero, desarrollar disciplina y construir un futuro financiero más sólido. Conocimiento gratuito que puede cambiar tu manera de pensar. 📈 #EducacionFinanc
+- Link de estudo: https://tiktok.com/@beyondlimits369/video/7715969640085622055
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.

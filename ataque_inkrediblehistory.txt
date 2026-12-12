@@ -2,18 +2,18 @@ ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (12/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[OK] EM ALTA: Ultimo video (857 views) superou sua media (680).
+[OK] EM ALTA: Ultimo video (860 views) superou sua media (703).
 [ALERTA MONETIZACAO] 1 video(s) abaixo de 60s. Travar roteiro acima de 68s.
-[OK] AUTORIDADE: Engajamento forte em 6.17%.
-- Seu campeao recente: '🕺 In 1518, a whole town could not stop dancing… and this really happened. T...' (1,237 views)
+[OK] AUTORIDADE: Engajamento forte em 6.4%.
+- Seu campeao recente: '🕺 In 1518, a whole town could not stop dancing… and this really happened. T...' (1,361 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (@talesbyyoshi | 4,500,000 views | Score 81.8x):
+Oportunidade #1 (#enestepueblo | 7,500,000 views | Score 265.7x):
+- Tema/Gancho: En este pueblo todos ACTIVAN LA RACHA#enestepueblo #historiasroblox #viral #huss #inthistown 
+- Link de estudo: https://tiktok.com/@pepebloxxx/video/7717422544705326357
+
+Oportunidade #2 (@talesbyyoshi | 4,600,000 views | Score 80.3x):
 - Tema/Gancho: In this town, we live on a giants head… watch the whole video for a suprise 🤫 #robloxstory #inthistown #inthisworld #dance #3danimation 
 - Link de estudo: https://tiktok.com/@talesbyyoshi/video/7715273326184107294
-
-Oportunidade #2 (@talesbyyoshi | 4,100,000 views | Score 69.1x):
-- Tema/Gancho: In this town, our monster dances to save us! #robloxstory #inthistown #inthisworld #roblox #dance 
-- Link de estudo: https://tiktok.com/@talesbyyoshi/video/7714535612778384671
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
