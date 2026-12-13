@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @MIGUELYBETO (12/12/2026)
+ENGENHARIA EXECUTIVA @MIGUELYBETO (13/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[OK] EM ALTA: Ultimo video (17,200 views) superou sua media (2,455).
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (718 views vs media 2,552). Reforcar choque visual no segundo 0.0.
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[OK] AUTORIDADE: Engajamento forte em 5.91%.
-- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (17,200 views)
+[OK] AUTORIDADE: Engajamento forte em 5.8%.
+- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (18,300 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#deudas | 45,100 views | Score 50.0x):
-- Tema/Gancho: Tu padre acaba endeudado por devolver un dinero que no era suyo💸#estafas #transf
-- Link de estudo: https://tiktok.com/@user7321042161790/video/7716886701972524321
+Oportunidade #1 (#personalfinance | 63,600 views | Score 44.3x):
+- Tema/Gancho: You’re winning if you’ve done these 7 steps at 20 #personalfinance #moneytok #financialliteracy #moneytips #savingmoney 
+- Link de estudo: https://tiktok.com/@wealthwlee/video/7714243208636534029
 
-Oportunidade #2 (#finanzaspersonales | 58,700 views | Score 47.9x):
-- Tema/Gancho: Aprende a administrar tu dinero, desarrollar disciplina y construir un futuro financiero más sólido. Conocimiento gratuito que puede cambiar tu manera de pensar. 📈 #EducacionFinanc
-- Link de estudo: https://tiktok.com/@beyondlimits369/video/7715969640085622055
+Oportunidade #2 (#personalfinance | 308,600 views | Score 41.7x):
+- Tema/Gancho: Financial Advent Calendar Challenge: Day 1 Find your starting point! It’s all up from here 😁 📈  #budgetingforbeginners #budgeting #personalfinanceforwomen #budgetingtiktok #moneymi
+- Link de estudo: https://tiktok.com/@hermoneymastery/video/7714425674106260750
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
