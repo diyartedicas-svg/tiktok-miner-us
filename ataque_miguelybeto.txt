@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @MIGUELYBETO (13/12/2026)
+ENGENHARIA EXECUTIVA @MIGUELYBETO (14/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (718 views vs media 2,552). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (743 views vs media 2,661). Reforcar choque visual no segundo 0.0.
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[OK] AUTORIDADE: Engajamento forte em 5.8%.
-- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (18,300 views)
+[OK] AUTORIDADE: Engajamento forte em 5.82%.
+- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (19,100 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#personalfinance | 63,600 views | Score 44.3x):
-- Tema/Gancho: You’re winning if you’ve done these 7 steps at 20 #personalfinance #moneytok #financialliteracy #moneytips #savingmoney 
-- Link de estudo: https://tiktok.com/@wealthwlee/video/7714243208636534029
+Oportunidade #1 (@finanzason | 243,700 views | Score 50.9x):
+- Tema/Gancho: El reto para juntar $1,378 en un año, pero al revés 💰 Así no lo abandonas en noviembre. Guárdalo y empieza en enero. ¿Con quién lo vas a hacer? 👇 #retodeahorro #ahorro #finanzasper
+- Link de estudo: https://tiktok.com/@finanzason/video/7718857855645814038
 
-Oportunidade #2 (#personalfinance | 308,600 views | Score 41.7x):
-- Tema/Gancho: Financial Advent Calendar Challenge: Day 1 Find your starting point! It’s all up from here 😁 📈  #budgetingforbeginners #budgeting #personalfinanceforwomen #budgetingtiktok #moneymi
-- Link de estudo: https://tiktok.com/@hermoneymastery/video/7714425674106260750
+Oportunidade #2 (#finanzaspersonales | 64,500 views | Score 48.5x):
+- Tema/Gancho: Aprende a administrar tu dinero, desarrollar disciplina y construir un futuro financiero más sólido. Conocimiento gratuito que puede cambiar tu manera de pensar. 📈 #EducacionFinanc
+- Link de estudo: https://tiktok.com/@beyondlimits369/video/7715969640085622055
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
