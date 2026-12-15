@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @MIGUELYBETO (14/12/2026)
+ENGENHARIA EXECUTIVA @MIGUELYBETO (15/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (743 views vs media 2,661). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (249 views vs media 2,716). Reforcar choque visual no segundo 0.0.
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[OK] AUTORIDADE: Engajamento forte em 5.82%.
-- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (19,100 views)
+[OK] AUTORIDADE: Engajamento forte em 6.28%.
+- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (19,900 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (@finanzason | 243,700 views | Score 50.9x):
+Oportunidade #1 (@finanzason | 567,200 views | Score 57.2x):
 - Tema/Gancho: El reto para juntar $1,378 en un año, pero al revés 💰 Así no lo abandonas en noviembre. Guárdalo y empieza en enero. ¿Con quién lo vas a hacer? 👇 #retodeahorro #ahorro #finanzasper
 - Link de estudo: https://tiktok.com/@finanzason/video/7718857855645814038
 
-Oportunidade #2 (#finanzaspersonales | 64,500 views | Score 48.5x):
-- Tema/Gancho: Aprende a administrar tu dinero, desarrollar disciplina y construir un futuro financiero más sólido. Conocimiento gratuito que puede cambiar tu manera de pensar. 📈 #EducacionFinanc
-- Link de estudo: https://tiktok.com/@beyondlimits369/video/7715969640085622055
+Oportunidade #2 (#deudas | 48,300 views | Score 49.6x):
+- Tema/Gancho: Tu padre acaba endeudado por devolver un dinero que no era suyo💸#estafas #transf
+- Link de estudo: https://tiktok.com/@user7321042161790/video/7716886701972524321
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.

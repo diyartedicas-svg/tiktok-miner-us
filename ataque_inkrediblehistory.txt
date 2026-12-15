@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (14/12/2026)
+ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (15/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (839 views vs media 845). Reforcar choque visual no segundo 0.0.
+[OK] EM ALTA: Ultimo video (906 views) superou sua media (873).
 [ALERTA MONETIZACAO] 1 video(s) abaixo de 60s. Travar roteiro acima de 68s.
-[OK] AUTORIDADE: Engajamento forte em 7.79%.
-- Seu campeao recente: '🕺 In 1518, a whole town could not stop dancing… and this really happened. T...' (2,006 views)
+[OK] AUTORIDADE: Engajamento forte em 7.82%.
+- Seu campeao recente: '🕺 In 1518, a whole town could not stop dancing… and this really happened. T...' (2,071 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#enestepueblo | 7,700,000 views | Score 265.4x):
-- Tema/Gancho: En este pueblo todos ACTIVAN LA RACHA#enestepueblo #historiasroblox #viral #huss #inthistown 
-- Link de estudo: https://tiktok.com/@pepebloxxx/video/7717422544705326357
-
-Oportunidade #2 (#enestepueblo | 441,600 views | Score 207.0x):
+Oportunidade #1 (#enestepueblo | 445,800 views | Score 206.5x):
 - Tema/Gancho: En este pueblo todos ya ACTIVARON la racha menos tu y yo #Enestepueblo #historiasroblox #roblox #viral 
 - Link de estudo: https://tiktok.com/@humanoide542/video/7717885668604562696
+
+Oportunidade #2 (@talesbyyoshi | 4,800,000 views | Score 78.6x):
+- Tema/Gancho: In this town, we live on a giants head… watch the whole video for a suprise 🤫 #robloxstory #inthistown #inthisworld #dance #3danimation 
+- Link de estudo: https://tiktok.com/@talesbyyoshi/video/7715273326184107294
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
