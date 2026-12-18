@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @MIGUELYBETO (16/12/2026)
+ENGENHARIA EXECUTIVA @MIGUELYBETO (18/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (226 views vs media 2,648). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (1,488 views vs media 2,815). Reforcar choque visual no segundo 0.0.
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[OK] AUTORIDADE: Engajamento forte em 7.21%.
-- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (20,300 views)
+[OK] AUTORIDADE: Engajamento forte em 7.06%.
+- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (20,800 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (@finanzason | 734,700 views | Score 57.6x):
+Oportunidade #1 (@finanzason | 807,500 views | Score 58.5x):
 - Tema/Gancho: El reto para juntar $1,378 en un año, pero al revés 💰 Así no lo abandonas en noviembre. Guárdalo y empieza en enero. ¿Con quién lo vas a hacer? 👇 #retodeahorro #ahorro #finanzasper
 - Link de estudo: https://tiktok.com/@finanzason/video/7718857855645814038
 
-Oportunidade #2 (#finanzaspersonales | 332,200 views | Score 51.7x):
-- Tema/Gancho: Cómo construir tu historial crediticio desde cero para comprar tu primer departamento en Perú. 🏠 Me lo compré a los 25, sin herencia ni lotería. 1️⃣ Saca una tarjeta de principiant
-- Link de estudo: https://tiktok.com/@danieldato/video/7718886324870106386
+Oportunidade #2 (#finanzaspersonales | 76,100 views | Score 49.5x):
+- Tema/Gancho: Aprende a administrar tu dinero, desarrollar disciplina y construir un futuro financiero más sólido. Conocimiento gratuito que puede cambiar tu manera de pensar. 📈 #EducacionFinanc
+- Link de estudo: https://tiktok.com/@beyondlimits369/video/7715969640085622055
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
