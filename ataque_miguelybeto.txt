@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @MIGUELYBETO (20/12/2026)
+ENGENHARIA EXECUTIVA @MIGUELYBETO (21/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (2,805 views vs media 3,002). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (183 views vs media 2,974). Reforcar choque visual no segundo 0.0.
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[OK] AUTORIDADE: Engajamento forte em 7.42%.
-- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (21,100 views)
+[OK] AUTORIDADE: Engajamento forte em 6.77%.
+- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (21,200 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#finanzaspersonales | 841,000 views | Score 48.5x):
-- Tema/Gancho: El reto para juntar $1,378 en un año, pero al revés 💰 Así no lo abandonas en noviembre. Guárdalo y empieza en enero. ¿Con quién lo vas a hacer? 👇 #retodeahorro #ahorro #finanzasper
-- Link de estudo: https://tiktok.com/@finanzason/video/7718857855645814038
-
-Oportunidade #2 (#finanzaspersonales | 294,000 views | Score 45.5x):
+Oportunidade #1 (#finanzaspersonales | 1,800,000 views | Score 56.3x):
 - Tema/Gancho: El reto de las 52 semanas en pareja 👫❤️ Si empiezan el 1 de enero, en diciembre van a tener más dinero de lo que han ahorrado en toda su relación 💰 Envíaselo a tu pareja para que c
 - Link de estudo: https://tiktok.com/@metodo_millonario/video/7721115713464798503
+
+Oportunidade #2 (#ahorro | 144,600 views | Score 52.6x):
+- Tema/Gancho: Reto de ahorro 2027: tú vs. tu bro, y el que falle paga los tacos 🌮 ¿Quién se raja primero? Envíaselo. Contenido educativo. #retodeahorro #ahorro #finanzaspersonales #disciplina #m
+- Link de estudo: https://tiktok.com/@group_pm/video/7721155572166348052
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
