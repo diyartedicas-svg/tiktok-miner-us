@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @MIGUELYBETO (21/12/2026)
+ENGENHARIA EXECUTIVA @MIGUELYBETO (22/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (183 views vs media 2,974). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (486 views vs media 3,034). Reforcar choque visual no segundo 0.0.
 [OK] MONETIZACAO: 100% dos videos recentes acima de 60s.
-[OK] AUTORIDADE: Engajamento forte em 6.77%.
-- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (21,200 views)
+[OK] AUTORIDADE: Engajamento forte em 7.2%.
+- Seu campeao recente: 'Si a tu papá le llegan $500 "por error"… devolverlos le puede salir carísim...' (21,400 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#finanzaspersonales | 1,800,000 views | Score 56.3x):
-- Tema/Gancho: El reto de las 52 semanas en pareja 👫❤️ Si empiezan el 1 de enero, en diciembre van a tener más dinero de lo que han ahorrado en toda su relación 💰 Envíaselo a tu pareja para que c
-- Link de estudo: https://tiktok.com/@metodo_millonario/video/7721115713464798503
-
-Oportunidade #2 (#ahorro | 144,600 views | Score 52.6x):
+Oportunidade #1 (#ahorro | 455,400 views | Score 61.2x):
 - Tema/Gancho: Reto de ahorro 2027: tú vs. tu bro, y el que falle paga los tacos 🌮 ¿Quién se raja primero? Envíaselo. Contenido educativo. #retodeahorro #ahorro #finanzaspersonales #disciplina #m
 - Link de estudo: https://tiktok.com/@group_pm/video/7721155572166348052
+
+Oportunidade #2 (#finanzaspersonales | 2,900,000 views | Score 56.9x):
+- Tema/Gancho: El reto de las 52 semanas en pareja 👫❤️ Si empiezan el 1 de enero, en diciembre van a tener más dinero de lo que han ahorrado en toda su relación 💰 Envíaselo a tu pareja para que c
+- Link de estudo: https://tiktok.com/@metodo_millonario/video/7721115713464798503
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
