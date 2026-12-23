@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (22/12/2026)
+ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (23/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (471 views vs media 975). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (505 views vs media 990). Reforcar choque visual no segundo 0.0.
 [ALERTA MONETIZACAO] 1 video(s) abaixo de 60s. Travar roteiro acima de 68s.
-[OK] AUTORIDADE: Engajamento forte em 8.92%.
-- Seu campeao recente: '🕺 In 1518, a whole town could not stop dancing… and this really happened. T...' (2,225 views)
+[OK] AUTORIDADE: Engajamento forte em 9.12%.
+- Seu campeao recente: '🕺 In 1518, a whole town could not stop dancing… and this really happened. T...' (2,229 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (@talesbyyoshi | 997,200 views | Score 51.3x):
+Oportunidade #1 (#enestepueblo | 345,600 views | Score 54.4x):
+- Tema/Gancho: Ahhh👀  #roblox #enestepueblo  #animacion3d #humor #fyp 
+- Link de estudo: https://tiktok.com/@kliip_reel/video/7721986862457294100
+
+Oportunidade #2 (@talesbyyoshi | 1,000,000 views | Score 51.5x):
 - Tema/Gancho: in this town, grinch brainrot 😵#inthistown #robloxstory #inthisworld #3danimation #dance 
 - Link de estudo: https://tiktok.com/@talesbyyoshi/video/7717492790732590367
-
-Oportunidade #2 (@talesbyyoshi | 2,300,000 views | Score 47.9x):
-- Tema/Gancho: In this town… I quit…#inthistown #robloxstory #inthisworld #3danimation #dance @JFunk 
-- Link de estudo: https://tiktok.com/@talesbyyoshi/video/7717843392067079455
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
