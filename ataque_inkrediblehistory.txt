@@ -1,19 +1,19 @@
-ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (27/12/2026)
+ENGENHARIA EXECUTIVA @INKREDIBLEHISTORY (28/12/2026)
 ============================================================
 
 1. AUDITORIA DO MEU CANAL:
-[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (555 views vs media 1,023). Reforcar choque visual no segundo 0.0.
+[CORRIGIR] ABAIXO DA MEDIA: Ultimo video (570 views vs media 1,029). Reforcar choque visual no segundo 0.0.
 [ALERTA MONETIZACAO] 1 video(s) abaixo de 60s. Travar roteiro acima de 68s.
-[OK] AUTORIDADE: Engajamento forte em 9.31%.
-- Seu campeao recente: '🕺 In 1518, a whole town could not stop dancing… and this really happened. T...' (2,240 views)
+[OK] AUTORIDADE: Engajamento forte em 9.27%.
+- Seu campeao recente: '🕺 In 1518, a whole town could not stop dancing… and this really happened. T...' (2,241 views)
 
 2. CRUZAMENTO COM VIRAIS DO SEU NICHO (EUA / ULTIMOS 30 DIAS):
-Oportunidade #1 (#untoldhistory | 63,100 views | Score 63.8x):
-- Tema/Gancho: 🎄 BEFORE YOU CELEBRATE CHRISTMAS, LET’S TALK ABOUT THE HISTORY WE RARELY DISCUSS. December 25 is not identified in the Bible as Yahusha’s birthday. Its association with the Nativit
-- Link de estudo: https://tiktok.com/@sheishealing_/video/7722573996545379615
+Oportunidade #1 (#enestepueblo | 1,000,000 views | Score 50.2x):
+- Tema/Gancho: EN MI PUEBLO, SI TE ESPANTAN… SE TE MUEVEN SOLAS!!! 👻👻 #enestepueblo #Roblox #espantan #fypシ  #Humor 
+- Link de estudo: https://tiktok.com/@rollos.criollos/video/7724051921291463944
 
-Oportunidade #2 (#robloxstory | 2,400,000 views | Score 55.8x):
-- Tema/Gancho: He asked her out every single day. She always said the same three words. 💔 Wait for the end. #roblox #robloxstory #loveyou #love #sad
-- Link de estudo: https://tiktok.com/@inworldstories/video/7723626877880978689
+Oportunidade #2 (#enestepueblo | 108,000 views | Score 45.1x):
+- Tema/Gancho: En este pueblo Tun Tun Sahur se enamoró de un BURRO 💀 #viral #parati #enestepueblo #roblox #hushushus 
+- Link de estudo: https://tiktok.com/@elollie09/video/7724108317592800520
 
 ORDEM PARA O CLAUDE: Modelar a Oportunidade #1 com a identidade 2D/3D deste canal, abertura escura + zoom, legenda 72px, 70-80s e Loop Infinito.
